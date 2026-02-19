@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   <script type="module">
+    import {trierParOrdreCroissant} from "./fonctions.js"
+    
+     const nombres=[]
+        for(let compteur=0;compteur<100;compteur++){
+                nombres.push(compteur)
+            }
+
+            const nombresPairs=nombres.filter(function(valeur){
+                return valeur%2==0
+            })
+            console.table(nombresPairs)
+
+
+            console.log("\n\n\n\n\n_____________trier par ordre croissant____________\n\n\n\n")
+            const pays=["Russie","Allemagne","Portugal","Cameroun"]
+            console.log(trierParOrdreCroissant(pays))
+   </script> 
+</body>
+</html>

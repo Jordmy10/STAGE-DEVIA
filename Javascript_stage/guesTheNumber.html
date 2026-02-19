@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+
+        import {VALEUR_MIN, VALEUR_MAX} from "./consts.js"
+        function areNumber(valeur1){
+            return (typeof valeur1 =="number") ;
+        }
+        
+        let nombreDeTentatives=0; 
+        const nombreAléatoire=Math.floor(Math.random()*(VALEUR_MIN,VALEUR_MAX));
+        
+        function isCorrectAnswer(entreeDuJoueur,tentatives){
+            if(entreeDuJoueur==nombreAléatoire){
+                alert("Génial, vous avez trouvé");
+                alert("Vous avez eu besoin de " + (tentatives+1) + " tentatives");
+            }
+        }
+
+        function tooSmallOrTooBig(entreeDuJoueur,tentatives){
+            if(entreeDuJoueur<nombreAléatoire){
+                alert("Trop bas !!!")
+            } else if(entreeDuJoueur>nombreAléatoire){
+                alert("trop élévé!!!")
+            } 
+        }
+
+        let reponseDuJoueur
+        do{
+            reponseDuJoueur=parseInt(prompt("Entrez un nombre compris entre " + VALEUR_MIN + " et " + VALEUR_MAX))
+            if (!areNumber(reponseDuJoueur)){
+                console.log("La réponse doit etre un nombre");
+            }
+            isCorrectAnswer(reponseDuJoueur)
+            tooSmallOrTooBig(reponseDuJoueur)
+            nombreDeTentatives++;  
+        } while (reponseDuJoueur!=nombreAléatoire);
+
+            
+            
+            
+            
+        
+    </script>
+</body>
+</html>

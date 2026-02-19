@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // if...else et ternaires 
+       /* function isNumber(age){
+            return typeof age!="number";
+        }
+
+        function isDefined(age){
+            return age ===undefined;
+        }
+
+        function statutPersonne(age){
+            if(isNumber(age)){
+                console.log( "L'age doit etre un nombre");
+                return;
+            }
+            if(isDefined(age)){
+                console.log( "Entrez un age");
+                return
+            }
+
+            age <= 3 ? console.log("Bébé")
+            :age < 11 ? console.log("Enfant")
+            :age < 21 ? console.log("Adolescent mineur")
+            :console.log("Adulte");
+        }
+        statutPersonne(45)*/
+
+
+        // switch cases 
+        function caractéristiquesStatut(statut){
+            switch(statut){
+                case "bébé":
+                    console.log("moins de 4 ans");
+                    break;
+                case "Enfant":
+                    console.log("Votre age est compris entre 3 et 11 ans");
+                    break;
+                case "Adolescent":
+                    console.log("Votre age est compris entre 12 et 20 ans");
+                    break;
+                case "Adulte":
+                    console.log("Vous avez plus de 21 ans");
+                    break;
+                default:
+                    console.log("Entrez un statut valide");
+            }
+        }
+
+        caractéristiquesStatut("Adulte");
+    </script>
+</body>
+</html>

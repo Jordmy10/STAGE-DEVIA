@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const nombrePairs=[]
+        const nombresImpairs=[]
+        for(let compteur=0;compteur<=100;compteur++){
+            if (compteur%2==0){
+                nombrePairs.push(compteur)
+            }else{
+                nombresImpairs.push(compteur)  
+            }
+        }
+        console.table(nombrePairs)
+        console.table(nombresImpairs)
+
+        // forEach()
+
+        // map()  
+            //  permet de créer un tableau à partir d'un autre tableau grace à une condition
+            // function(<valeur>, <index>) est une callbackfunction qui est une fonction dans une fonction
+            //  map renvoie un tableau de meme taille que le tableau initial
+        const moitié=nombrePairs.map(function(valeur){
+            return valeur/2
+        })
+        console.table(moitié)
+
+        // filter()
+        // peut retourner un tableau de taille différente car supprime les elts du tableau initial ne respectant pas la condition
+        const listeNotes=[10,20,30,40,50,false,[],{},null,undefined]
+        const listeFiltree = listeNotes.filter(function(valeur){
+            return Boolean(valeur)
+        })
+        console.table(listeFiltree)
+    </script>
+</body>
+</html>
