@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            flex-direction: column;
+        }
+
+        section{
+            width: 100%;
+            height: 100%;
+            display: flex;
+            gap: 10px;
+            position: relative;  /*Déplaçable relativement à son parent body*/
+        }
+
+        .box1{
+            /* positions  */
+            position:static ; /**/
+            background-color: brown;
+            height: 50px;
+            width: 50px;
+            justify-content: center;
+        }
+
+        .box2{
+            background-color: aqua;
+            height: 50px;
+            width: 50px;
+            justify-content: center;
+        }
+
+        .box3{
+            background-color: blueviolet;
+             height: 50px;
+            width: 50px;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <p class="box1"></p>
+        <p class="box2"></p>
+        <p class="box3"></p>
+    </section>
+    <section>
+        <article>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus quaerat molestiae quae rem ab omnis ipsa
+             facilis minus repellat ad voluptatibus enim sed, alias est iusto beatae dolore adipisci animi?
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum illum impedit quas maiores, eaque ad
+              quisquam et! Omnis neque excepturi deleniti earum aut, consequatur distinctio quas praesentium quae 
+              consectetur reiciendis!
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ipsa, dolore? Sapiente iure ex sequi autem soluta,
+             laudantium excepturi odio maiores. Cumque reiciendis quisquam at harum vitae dignissimos incidunt unde qui.
+             Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatem explicabo praesentium atque tempore,
+              maxime, error maiores possimus vero nobis consectetur quasi ad itaque repudiandae? Ad iusto soluta ut 
+              tempore nulla?
+        </article>
+    </section>
+</body>
+</html>

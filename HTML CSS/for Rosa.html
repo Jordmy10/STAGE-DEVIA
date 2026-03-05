@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body{
+            display: flex;
+            justify-content: center;
+            gap: 75px;
+            position: relative;
+        }
+
+        section > #Yes + #No{
+            margin: 2cm;
+        }
+
+        #Yes{
+            background-color: red;
+            color: white;
+            font-size: 1.2rem;
+            font-weight: bold;
+            height: 40px;
+            width: 125px;
+            border: solid 2px gray;
+            border-radius: 25px;
+            text-align: center;
+        }
+
+        #No{
+            background-color: whitesmoke;
+            position: absolute;
+            color: rgb(240, 11, 11);
+            font-size: 1rem;
+            font-weight: bold;
+            height: 45px;
+            width: 135px;
+            border: solid 2px rgb(240, 11, 11);
+            border-radius: 25px;
+            text-align: center;
+            transition: left 1s, top 1s;
+        }
+
+        #No:hover{
+            cursor: pointer;
+            background-color: blanchedalmond;
+            color: brown;
+            /* animation: move 2s ease-in 0s 4 normal forwards; */
+            
+            
+        }
+
+        @keyframes move{
+          from{
+            transform: translate(0,0);
+          }
+
+          to{
+            transform: translate(200px,50px);
+          }
+            
+        }
+
+    </style>
+</head>
+<body>
+    <section>
+        <article>
+            <h1>POUR MA REINE</h1>
+            <h1><span>R</span>OSA <span>D</span>ANIELLA <span>T</span>IFFANY <span>B</span>ASSE</h1>
+        </article>
+        <article></article>
+    </section>
+    <section>
+        <button id="Yes">Yess!!!</button>
+        <button id="No">Nooo!!!</button>
+    </section>
+    <script>
+        
+        const btn=document.getElementById("No");
+        const textes=["You're sure ?","Try again","Allez mon bébé","T'as pas le choix!"]
+        let index=0
+        btn.addEventListener("mouseenter",()=>{
+            // const randomIndex=Math.floor(Math.random()*textes.length)
+            // for(let index=0;index<=textes.length;index=index+1){
+            index=(index+1) % textes.length
+                btn.textContent=textes[index];
+        // }
+        })
+
+        btn.addEventListener("mouseenter",()=>{
+            const maxX=window.innerWidth-btn.offsetWidth;
+            const maxY=window.innerHeight-btn.offsetHeight;
+
+            const randomX=Math.random()*maxX;
+            const randomY=Math.random()*maxY;
+
+            btn.style.left=randomX + "px";
+            btn.style.top=randomY + "px";
+        })
+
+        btn.addEventListener("mouseleave",()=>{
+            btn.textContent="Nooo!!!"
+        })
+    </script>
+</body>
+</html>

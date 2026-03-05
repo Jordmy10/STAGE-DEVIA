@@ -44,18 +44,25 @@ export function motLePlusLong(chaine){
     }
 
 export function masquerNumeroDeTelephone(numero){
-    return numero.replace(numero.slice(-5),"*****")
-    // numero.slice(0,-4) + 
+    return numero.replace(numero.slice(0,numero.length-4),"*".repeat(numero.length-4))
 }
 
 // palindrome
-export function palindrome(chaine){
+export function estUnPalindrome(chaine){
         return chaine===chaine.split("").reverse().join("")? console.log(chaine + " est un palindrome" ): console.log(chaine + " n'est pas un palindrome")
 }
 
 // inverser l'ordre des elements d'un tableau ou une chaine
 export function inverserOrdre(tableau){
     return tableau.reverse()
+}
+
+// trouver les hashtags
+export function findHashtag(chaine){
+    const tabChaine=chaine.split("")
+    tabChaine.forEach(function(valeur){
+        return valeur.indexOf("#")
+    })
 }
 
 export {sommeDesElementsDuTableau, capitalizeWordAndSentence, trierParOrdreCroissant, filtrerNombresPairs}

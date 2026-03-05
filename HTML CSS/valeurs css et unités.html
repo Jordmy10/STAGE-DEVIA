@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* Différents types d'unités css */
+            /* unités de longueur absolue : ces unités de dependent pas de quelque chose cad un parent par exemple 
+            et leur valeur reste constante */
+            /* exemples */
+            .absolute{
+                background-color: aquamarine;
+                height: 200px;
+                width: 5cm; 
+                font-size: 40px
+            }
+
+            
+            /* unités de longueur relative: elles permettent d'exprimer des quantités rrlatives à quelque chose
+            d'autre comme un élément du parent ou la taille de la zone d'affichage. */
+                /* exemples */
+                 .absolute article{
+                    font-size: 0.5em ; /* d'ou la moitié de la taille de la police du parent compris entre 0 et 1*/
+                 } 
+
+                 .absolute{ 
+                     height: 20vh; /* soit 20% de la hauteur de la zone d'affichage */
+                    width: 20vw;   /* 20% de la largeur de la zone d'affichage de la page*/
+                 } 
+    </style>
+</head>
+<body>
+    <section class="absolute">
+        <article>1</article>
+        <article>2</article>
+        <article>3</article>
+    </section>
+      <!-- <section class="relative">
+        <article>4</article>
+        <article>5</article>
+        <article>6</article>
+    </section> -->
+</body>
+</html>

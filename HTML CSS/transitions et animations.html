@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+body{
+    /* display: flex;
+    justify-content: center; */
+}
+
+    button {
+        color: tomato;
+        background-color: cadetblue;
+        border: solid 2px black;
+        border-radius: 4px;
+        width: 5cm;
+        height: 2cm;
+        text-decoration: none;
+        position: relative;
+        transition-property: color font-size; /*Définir les propriétés de l'elt initial qui seront affectées par les transtiti0ns*/
+        transition-delay: 3s;
+        transition-duration: 1s;
+        transition-timing-function: ease-in;
+    }
+
+    button:hover{
+        color:blue;
+        font-size: 0.5rem;
+    }
+
+    .animation{
+        font-size: 25px;
+        position: relative;
+    }
+
+    .animation::before{
+        content: " ";
+        position: absolute;
+        /* height: 3px;
+        width: 10px;
+        bottom:0; */
+        font-size: 25px;
+    }
+
+    .animation::before{
+        /* background-color: blueviolet; */
+        color: blueviolet;
+        animation-name: move;
+        animation-duration:3s;
+        animation-delay: 1s;
+        animation-fill-mode: forwards;
+        animation-timing-function: steps(5,jump-start);
+    }
+
+    
+
+    @keyframes move {
+
+        /* 0%{
+            width: 0%;
+        }
+
+        40%{
+            width: 40%;
+        }
+
+        75%{
+            width: 75%;
+            color: aqua;
+        }
+
+        100%{
+            width: 100%;
+        } */
+         0%{
+            font-size: 0%;
+         }
+
+         25%{
+            content: "An";
+            font-size: 100%;
+         }
+
+         50%{
+            content: "Anim";
+            font-size: 100%;
+         }
+
+         75%{
+            content: "Animat";
+            font-size: 100%;
+         }
+
+         100%{
+            content: "Animation";
+            font-size: 100%;
+         }
+    }
+
+    .write{
+        position: relative;
+        font-size: 25px;
+        background-color: rebeccapurple;
+        height: 100px;
+        width: 100px;
+        border-radius: 30%;
+    }
+
+    .write:hover{
+        content: " ";
+        position: absolute;
+        animation-name: rotate;
+        animation-duration: 4s;
+        animation-delay: 1s;
+        animation-play-state: running;
+        /* animation-direction: normal; */
+        animation-fill-mode: forwards;
+        animation-timing-function: ease-in;
+    }
+
+    @keyframes rotate {
+        0%{
+            transform: rotate(0);
+            background-color: aqua;
+        }
+
+        25%{
+            transform: rotate(90);
+            background-color: blue;
+         }
+
+         50%{
+            transform: rotate(90);
+         }
+
+         75%{
+            transform: rotate(360deg);
+         }
+
+         100%{
+           transform: rotate(360deg);
+         }
+    }
+   
+</style>
+<body>
+    <button>Click me</button>
+    <a class="animation"></a>
+    <p class="write"></p>
+</body>
+</html>

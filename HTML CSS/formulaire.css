@@ -1,0 +1,185 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+}
+
+form{
+    height: 16cm;
+    width: 25cm;
+    border-radius: 25cm;
+    margin-top: 5vh;
+    /* margin-left: 25vw; */
+    display: flex;
+    flex-direction: row;
+}
+
+ .fond-blanc{
+    background-color: white;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 30px;
+    gap: 10px;
+    font-size: 25px;
+}
+
+.fond-blanc header{
+    margin-top: 15px;
+    margin-bottom: 40px;
+}
+
+.fond-blanc h1{
+    font-size: 1.5em;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+
+.fond-blanc h4{
+    font-size: 0.7em;
+    font-family: Arial, Helvetica, sans-serif;
+    color: grey;
+}
+
+.fond-blanc p{
+    font: 0.6em sans-serif;
+    text-align: center;
+}
+
+
+
+.fond-blanc input{
+    width: 75%;
+    height: 10%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 10%;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif; 
+    border: solid 2px;
+    border-color: rgb(191, 192, 188);
+    padding-left: 10px;
+}
+
+label{
+    font-size: 18px;
+    font-family: Arial, Helvetica, sans-serif; 
+    margin-left: 50px;
+    font-weight: bold;
+}
+
+.bouton1{
+    background-color: blueviolet;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.bouton2{
+    font-size: 16px;
+    cursor: pointer;
+    width: 75%;
+    height: 10%;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    margin-left: 10%;
+    font-family: Arial, Helvetica, sans-serif; 
+    border: solid 2px;
+    padding-left: 75px;
+    padding-top: 17px;
+}
+
+ img{
+    width: 15%;
+    padding: 0px 0 0 10px;
+}
+
+
+ .fond-violet{
+    background-color: blueviolet;
+    width: 50%;
+    height: 100%;
+    padding: 30px;
+    gap: 10px;
+}
+
+ .fond-violet article {
+        margin-top: 50%;
+        font-size: 80px;
+        color: white;
+        text-align: center;
+
+    }
+
+@media (max-width: 768px) {
+
+    body{
+        display: flex;
+        justify-content: center;
+    }
+
+    form {
+    height: 100vh;
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    }
+
+    .fond-blanc {
+        width: 100%;
+        height: 75%;
+        font-size: 25px;
+    }
+
+    .fond-blanc p{
+        font-size: 0.7em;
+    }
+
+    .fond-violet {
+        width: 100%;
+        height: 25%;
+        order: -1;
+    }
+
+    label {
+        margin-left: 20px;
+        font-size: 20px;
+    }
+
+    .fond-blanc input,
+    .bouton2 {
+        width: 90%;
+        margin-left: 15px;
+        font-size: 15px;
+    }
+
+    .bouton2{
+        padding-left: 50px;
+        padding-top: 12px;
+    }
+
+    img {
+        width: 20%;
+        height: 110%;
+        padding-right: 20px;
+        padding-bottom: 50px;
+    }
+
+    .fond-violet article {
+        margin-top: 50px;
+        font-size: 50px;
+        color: white;
+        text-align: center;
+
+    }
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+            display: grid;
+            grid-template-columns: 3fr 2fr 1fr ; /* l'unité fr sert à definir l'espace entre les colonnes d'une grille ,il représente une fraction de l'espace disponible du conteneur de trame*/
+            gap: 20px;
+            grid-template-columns: repeat(3,1fr); /* répète 3 fois la fraction 1fr */
+        }
+
+        .container2{
+            display: grid;
+           /* grid-template-columns: repeat(3,1fr); */
+            grid-template-columns: repeat(autofill, minmax(100px,1fr)); /* ajuste automatiquement le nombre de colonnes en fonction de la taille disponible du conteneur */
+            grid-auto-rows: minmax(100px,auto); /* définit une hauteur minimale de 100px pour chaque ligne, mais permet à la hauteur de s'ajuster automatiquement en fonction du contenu */
+            gap: 20px;
+        }
+
+        article{
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body>
+    <section class="container">
+        <article>0</article>
+        <article>1</article>
+        <article>2</article>
+        <article>3</article>
+        <article>4</article>
+        <article>5</article>
+    </section>
+    <section class="container2">
+        <article>0</article>
+        <article>1</article>
+        <article>2</article>
+        <article>3</article>
+        <article>4</article>
+        <article>5</article>
+    </section>
+</body>
+</html>

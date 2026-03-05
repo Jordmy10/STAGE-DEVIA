@@ -25,17 +25,22 @@
             const chaine1="Le Javascript est un langage de programmation"
             console.log(motLePlusLong(chaine1))
 
-            console.log("\n\n\n______Masquer les 6 premiers chiffres d'un numéro de téléphone________\n\n")
+            console.log("\n\n\n______Masquer un numéro sauf les 4 derniers chiffres________\n\n")
             import {masquerNumeroDeTelephone} from "./fonctions.js"
-             const numero1="123456789"
+             const numero1="123456"
             console.log(masquerNumeroDeTelephone(numero1))
 
             console.log("\n\n\n______palindrome________\n\n")
-            import {palindrome} from "./fonctions.js"
+            import {estUnPalindrome} from "./fonctions.js"
              const mot1="javascript"
              const mot2="ekitike"
-             console.log(palindrome(mot1))
-             console.log(palindrome(mot2))
+             console.log(estUnPalindrome(mot1))
+             console.log(estUnPalindrome(mot2))
+
+             console.log("\n\n\n______trouver les #________\n\n")
+             import {findHashtag} from "./fonctions.js"
+             const mot="#JS #DEV"
+             console.log(findHashtag(mot))
     </script>
 </body>
 </html>
